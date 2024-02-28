@@ -12,15 +12,11 @@ To use mycato on a Mac running 14.0x-14.3x the attached system file must be inst
 1. Open the "Terminal" application. It can be found using Launchpad (under Utilities), Spotlight (search for "term"), Siri (Hey Siri, open Terminal, or in Applications->Utilities.
 
 1. Cut/paste the following line into the terminal window and press enter. This will rename and copy the file into a protected system folder. You will be prompted for an admin password which must be typed correctly. Press enter.
-
-```
-    sudo cp ./Downloads/tech.auli.cato.plist.txt /Library/LaunchDaemons/tech.auli.cato.plist
-```
+    ```
+    sudo cp ./Downloads/tech.auli.cato.plist.txt /Library/LaunchDaemons/tech.auli.cato.plist```
 1. Cut/paste again. This line activates the fix permanently.
-
-```
-   sudo launchctl load -w /Library/LaunchDaemons/tech.auli.cato.plist
-```
+   ```
+   sudo launchctl load -w /Library/LaunchDaemons/tech.auli.cato.plist```
 ## Verification
 
 To verify correct installation, cut/paste again, then connect/disconnect/connect Cato from USB, waiting about 10 seconds between steps.
